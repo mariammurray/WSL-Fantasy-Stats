@@ -42,5 +42,9 @@
   {
     "matchday": 11,
     "path": "matchday_11.json"
+  },
+  {
+    "matchday": 12,
+    "path": "matchday_12.json"
   }
 ]
